@@ -30,7 +30,7 @@ Grok Bot has no hooks. A rule like "draft, never send" lives only in the prompt,
 python3 -m unittest discover -s tests -t . -v
 ```
 
-Python 3.9+, standard library only.
+Python 3.10+, standard library only.
 
 ## Use it with Grok Bot
 
